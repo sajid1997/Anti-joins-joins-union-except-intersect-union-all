@@ -1,29 +1,29 @@
-# SQL Joins and Set Operators Practice
+# SQL Joins, Anti-Joins, and Set Operators
 
-## Overview
-This repository contains my SQL Server practice queries using a SalesDB database. It focuses on understanding and applying SQL joins, anti joins, and set operators through practical business scenarios.
+A collection of SQL Server practice queries using the `SalesDB` database. The exercises explore how to combine, compare, and filter relational data across customers, orders, employees, and products.
 
 ## Topics Covered
 
-### 1. SQL Joins
+### Joins
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
 - FULL OUTER JOIN
 
-### 2. Anti Joins
-- LEFT ANTI JOIN
+### Anti-Join Patterns
+- LEFT JOIN with NULL filtering
 - NOT EXISTS
 - NOT IN
 
-### 3. SQL Set Operators
+### Set Operators
 - UNION
 - UNION ALL
 - EXCEPT
 - INTERSECT
 
 ## Database Tables
-The practice queries use the following tables:
+
+The queries reference these tables in the `Sales` schema:
 
 - Customers
 - Employees
@@ -31,22 +31,23 @@ The practice queries use the following tables:
 - OrdersArchive
 - Products
 
-## Practical Exercises
-- Retrieving customer order details.
-- Analyzing product sales and quantities.
-- Finding customers without orders.
-- Identifying products that have never been ordered.
-- Combining current and archived order records.
-- Finding records that exist in one table but not another.
-- Identifying common records between two tables.
-- Analyzing employee and order relationships.
+## Business-Style Exercises
 
-## Tools
+- Retrieve order details with customer and product information.
+- Find customers who have not placed orders.
+- Calculate customer order counts and sales totals.
+- Identify products that have never been ordered.
+- Compare current orders with archived orders.
+- Find common records and records that exist in only one dataset.
+
+## Files
+
+- [joins-and-set-operators-practice.sql](./joins-and-set-operators-practice.sql) — practice questions and query examples.
+
+## Requirements
+
 - Microsoft SQL Server
 - SQL Server Management Studio (SSMS)
-- T-SQL
-
-## Purpose
-The purpose of this repository is to strengthen my SQL querying skills, improve my understanding of relational database operations, and develop practical skills for SQL Developer and Data Analyst roles.
+- A `SalesDB` database with the tables and columns referenced in the script.
 
 **Author:** Sajid Karim
