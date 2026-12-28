@@ -9,6 +9,18 @@
  INNER JOIN Sales.Orders AS O
      ON O.CustomerID = C.CustomerID;
 
+ /* Question 1B — RIGHT JOIN: return every order, including any order
+    without a matching customer record. */
+ SELECT
+     O.OrderID,
+     O.CustomerID,
+     C.FirstName,
+     C.LastName,
+     O.Sales
+ FROM Sales.Customers AS C
+ RIGHT JOIN Sales.Orders AS O
+     ON O.CustomerID = C.CustomerID;
+
  /* Question 2 — Order details with product information. */
  SELECT
      O.OrderID, O.ProductID, P.Product, P.Category,
